@@ -356,4 +356,54 @@ Este arquivo registra procedimentos assistidos por IA no repositório, com o obj
 - Arquivos modificados:
   - .github/workflows/ci.yml
   - ia-log.md
+
+## Entrada 14
+
+- Data e hora do procedimento: 2026-12-13 10:11:31 -03
+- Prompt do usuário (sem modificações):
+
+> objetivo: checar postagens de angell gunn q não tem traduções e propor as traduções para as línguas cobertas pelo projeto
+> contexto: trata-se de produção literária no formato de postagens de blog, além de alguns outros formatos (como as páginas com  pdf). o autor criou personagens-autores heterônimos com um histórico existente na postagem "Sobre" e fichas em json. o projeto é escrito em português de forma autoral e sem participação rotineira de LLM nessa fase; as traduções tem suporte variável de LLM, o qual costuma ser declarado em cada tradução (checar uma postagem representativa de cada língua para exemplo). as páginas em mandarim vivem em suas próprias pastas específicas.
+> restrições: não modificar nenhum arquivo sem solicitar autorização. explicar qual a mensagem de esclarecimento de uso de LLM será colocada nas postagens. procurar manter o estilo próprio de cada heterônimo, avaliando o conjunto de postagens na pasta de cada um. não escrever postagens em português, apenas traduções conforme solicitado e autorizado.
+> critério de conclusão: encerrar tão logo o objetivo específico solicitado (relacionado às traduções) seja atingido.
+>
+> adicionalmente: transformar, apenas nessa execução, essa sequencia OCRC em uma skill de tradução deste projeto, q deve permanecer dentro do repo comitado
+>
+> importante: todas as execuções de LLM devem atualizar oarquivo ia-log.md, exceto q exista declaração em contrário (essa ordem deve constar no final da nova skill e de todas as skills desse projeto)
+
+- Arquivos modificados:
+  - .github/skills/project-literary-translator/SKILL.md
+  - ia-log.md
+
+## Entrada 15
+
+- Data e hora do procedimento: 2026-12-13 10:17:46 -03
+- Prompt do usuário (sem modificações):
+
+> Autorize quais traduções de Angell Gunn devem ser preparadas... mais precisamente o campo escolhido foi scope=pesquisa-com-ia → inglês, francês e mandarim; llm_revision=Não indicar LLM por enquanto.
+
+- Arquivos modificados:
+  - content/gunn/learn-from-ai.en.md
+  - content/gunn/apprendre-ia.fr.md
+  - content/古恩/xuexi-llm.zh.md
+  - ia-log.md
+
+## Entrada 16
+
+- Data e hora do procedimento: 2026-12-13 10:18:00 -03
+- Prompt do usuário (sem modificações):
+
+> Autorize quais traduções de Angell Gunn devem ser preparadas. Minha proposta inicial exclui o rascunho `dossie` até ele sair de draft e inclui `pesquisa-com-ia` nas quatro línguas principais do corpus heteronímico (pt-br, en, fr, zh).
+
+- Resposta estruturada (sem modificações):
+
+> scope=pesquisa-com-ia → inglês, pesquisa-com-ia → francês, pesquisa-com-ia → mandarim
+>
+> llm_revision=Não indicar LLM por enquanto
+
+- Arquivos modificados:
+  - content/gunn/learn-from-ai.en.md
+  - content/gunn/apprendre-ia.fr.md
+  - content/古恩/xuexi-llm.zh.md
+  - ia-log.md
   
