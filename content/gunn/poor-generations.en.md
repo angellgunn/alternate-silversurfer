@@ -43,7 +43,7 @@ P.S. (11/18/26): I started this text in July 2025 and finished it a year later. 
 ![Mathematicians are feeling it firsthand!](/img/first-time.webp)
 _Easy there, mathematician!_
 
-This post was translated with LLM and checked by the author.
+This post was translated with LLM and revised by the author.
 
 [chiang]: https://www.newyorker.com/tech/annals-of-technology/chatgpt-is-a-blurry-jpeg-of-the-web
 [meu]: colapse.en.md
@@ -56,4 +56,4 @@ This post was translated with LLM and checked by the author.
 [xena]: https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/
 [lean]: https://leodemoura.github.io/blog/2026-10-15-lean-now-ships-with-verified-kernels/
 
-<!-- Translated with Gemini and checked by the author -->
+<!-- Translated using Gemini and revised by the author -->

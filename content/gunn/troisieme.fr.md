@@ -68,4 +68,6 @@ Mise à jour (11/12/17): J'ai installé la mise à jour 10.13.2 de High Sierra e
 
 Mise à jour (07/02/18): J'ai installé la mise à jour 10.13.3 de High Sierra, recommandée pour protéger le système contre la vulnérabilité Spectre. Le même problème s'est produit et j'ai dû appliquer à nouveau le _hack_, avec une nouvelle fois succès. Je n'ai pas l'intention de faire d'autres mises à jour, car elles pourraient compromettre définitivement le système.
 
-> Note : ce projet est publié dans plusieurs langues, mais les versions ne proviennent pas toutes de la même origine. Les traductions en français ont été réalisées principalement par un modèle de langage (principalement Gemini), puis révisées par l’auteur.
+Traduit par un modèle de langage et révisé par l’auteur.
+
+<!-- Traduit à chatGPT (2023) et revisé par l'auteur -->

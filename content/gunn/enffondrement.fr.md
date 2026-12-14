@@ -115,10 +115,10 @@ De plus, on observe facilement les tics des LLM devenus célèbres, comme la ré
 ![Un mème mathématique de chatGPT datant de 2023](/img/chatgpt-math.jpg)
 _Ils ont commencé par emmener les artistes, mais je suis resté silencieux : j'étais mathématicien !_
 
-Traduit en français par un modèle de langage, puis révisées par l’auteur.
+Traduit par un modèle de langage et révisé par l’auteur.
 
 [post]: pauvres-generations.fr.md
 [bald]: ../calvino/
 [fran]: ../francisco/
 
-<!-- Traduit pour chatGPT (2023) et pour MAI Copilot models sur VSCode (2026) avec révisions de l'auteur -->
+<!-- Traduit à chatGPT (2023) et MAI Copilot models sur VSCode (2026) et revisé par l'auteur -->

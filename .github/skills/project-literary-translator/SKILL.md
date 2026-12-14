@@ -28,16 +28,22 @@ Checar as postagens de um personagem-autor indicado pelo usuário e identificar 
   - Dothraki e Nheengatu são idiomas configurados no projeto, mas podem ter usos próprios ou não pertencer ao conjunto literário de um heterônimo.
 - Checar uma postagem representativa de cada língua antes de redigir ou declarar tradução assistida por LLM.
 - Preservar links, notas de rodapé, referências, blocos de código e estrutura Markdown conforme o idioma permita.
+- Verificar se a postagem comtém uma linha html comentada indicando que ocorreu revisão humana, e se a nota de transparência sobre LLM está presente.
 
 ## Convenções de transparência sobre LLM
 
 Ao traduzir:
 
-- Se a tradução em francês tiver sido realizada principalmente por LLM e revista pelo autor, usar uma nota equivalente a:
-  > Note : ce projet est publié dans plusieurs langues, mais les versions ne proviennent pas toutes de la même origine. Les traductions en français ont été réalisées principalement par un modèle de langage (principalement Gemini), puis révisées par l’auteur.
-- Se a versão em mandarim tiver sido realizada principalmente por LLM sem revisão humana, usar uma nota equivalente a:
-  > 附记：本项目采用多语言发布，但各语种版本的翻译来源并不统一。中文版本的翻译主要由大语言模型（尤其是 Gemini）独立完成，尚未经过人工审校。
-- Se houver revisão humana pelo autor em mandarim ou em outra língua, declarar essa revisão explicitamente em vez de reutilizar a nota correspondente a conteúdo não revisado.
+- Se a tradução em inglês tiver sido realizada principalmente por LLM, usar uma nota e uma tag html comentada equivalente a (a tag deve ser colocada se o autor tiver declarado o modelo usado, caso contrário, apenas a nota):
+This post was translated with LLM and not checked by humans.
+  <!-- Translated using <LLM name> and not revised by the author -->
+- Se a tradução em francês tiver sido realizada principalmente por LLM, usar uma nota e uma tag html comentada equivalente a (a tag deve ser colocada se o autor tiver declarado o modelo usado, caso contrário, apenas a nota):
+  Traduit par un modèle de langage et non révisé par des humains.
+  <!-- Traduit à <nom du LLM> et non révisé par l'auteur -->
+- Se a versão em mandarim tiver sido realizada principalmente por LLM, usar uma nota equivalente a:
+  > 附记：本项目采用多语言发布，但各语种版本的翻译来源并不统一。中文版本的翻译主要由大语言模型 独立完成，尚未经过人工审校。
+- Se houver uma tag html comentada indicando revisão humana pelo autor em qualquer língua (exceto português), a postagem não deve ser tocada.
+- Assuma que todas as postagens em português são originais e não devem ser alteradas, nem mesmo para correção de erros de digitação ou formatação.
 - Não afirmar revisão humana em uma tradução que não tenha recebido revisão autorizada e verificável.
 - Mostrar o texto exato da nota proposta antes de inserir qualquer declaração em arquivo.
 
@@ -46,10 +52,12 @@ Ao traduzir:
 - Não modificar nenhum arquivo sem solicitação explícita e autorização do usuário.
 - Não criar traduções, notas, frentes, links ou arquivos auxiliares por iniciativa própria.
 - Não escrever postagens em português durante traduções; novas postagens devem ser consideradas fora do escopo desta skill.
-- Não padronizar todas as vozes: conservar diferenças entre Angell Gunn e os demais heterônimos, a partir do exame de suas próprias produções.
+- Não padronizar todas as vozes: conservar diferenças entre os heterônimos, a partir do exame de suas próprias produções.
 - Não alterar integralmente versões já existentes sem identificar o que está faltando e pedir autorização.
 - Não alterar conteúdo fora da língua, da postagem ou dos formatos autorizados.
 - Explicar antes da edição qual mensagem de esclarecimento sobre uso de LLM será adicionada, em caso de tradução assistida.
+- Nunca alterar postagens em português, nem mesmo para correção de erros de digitação ou formatação.
+- Nunca alterar postagens em que haja uma tag html comentada indicando revisão humana pelo autor.
 
 ## Procedimento
 
@@ -72,6 +80,8 @@ Encerrar assim que o objetivo específico da auditoria de traduções tiver sido
 - notificação das mensagens de transparência necessárias preparada;
 - nenhuma tradução escrita sem autorização.
 
-Não continuar para tarefas gerais de manutenção, modernização ou criação de conteúdo que não sejam necessárias para essa conclusão.
+Não continuar para tarefas que não sejam necessárias para essa conclusão.
 
-Toda execução realizada por LLM nesta skill ou em qualquer skill deste projeto deve atualizar `ia-log.md`, exceto quando existir declaração explícita em contrário. Esta regra deve constar no final de todas as skills do projeto.
+Toda execução realizada por LLM nesta skill deve atualizar `ia-log.md`, exceto quando existir declaração explícita em contrário.
+
+<!-- Fiz algumas modificações na skill para deixar claro que a revisão final será humana e não deve ser alterada. Deixei a colocação de tags indicando que a revisão humana foi realizada apenas para mim, a princípio. -->

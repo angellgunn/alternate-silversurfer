@@ -43,7 +43,7 @@ P.-S. (18/11/26) : j'ai commencé ce texte en juillet 2025 et je l'ai terminé u
 ![Les mathématiciens le ressentent dans leur chair !](/img/first-time.webp)
 _Du calme, mathématicien !_
 
-Traduit en français par un modèle de langage, puis révisées par l’auteur.
+Traduit par un modèle de langage et révisé par l’auteur.
 
 [chiang]: https://www.newyorker.com/tech/annals-of-technology/chatgpt-is-a-blurry-jpeg-of-the-web
 [meu]: enffondrement.fr.md
@@ -56,4 +56,4 @@ Traduit en français par un modèle de langage, puis révisées par l’auteur.
 [xena]: https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/
 [lean]: https://leodemoura.github.io/blog/2026-10-15-lean-now-ships-with-verified-kernels/
 
-<!-- Traduit à Gemini avec révisions de l'auteur -->
+<!-- Traduit à Gemini et révisé par l'auteur -->

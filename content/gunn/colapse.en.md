@@ -131,10 +131,10 @@ In addition, the LLM tics that later became famous are easily observable, such a
 ![A mathematical meme by chatGPT from 2023](/img/chatgpt-math.jpg)
 _First they came for the artists, but I said nothing: I was a mathematician!_
 
-Translated to english by LLM, and further revised by the author.
+This post was translated with LLM, and revised by the author.
 
 [post]: pobres-geracoes.pt-br.md
 [bald]: ../calvino/
 [fran]: ../francisco/
 
-<!-- Translated by chat GPT (2023) and by MAI models with VSCode Copilot integration (2026), and revised by the author -->
+<!-- Translated using chat GPT (2023) and by MAI models with VSCode Copilot integration (2026), and revised by the author -->

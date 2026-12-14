@@ -49,3 +49,5 @@ In addition, it was necessary to generate a cryptographic key pair in the _pipel
 _Très, très simple!_ I did everything from a tablet! And the integration was lightning fast, lasting less than 15 seconds!
 
 PS: The only limitation for me was that Alpine Linux has no option to configure _locales_, and this prevented me from accentuating the page title. But that was all. The symbols and accentuation within the text of the posts are preserved.
+
+<!-- Translated by the author before LLM existed. -->
