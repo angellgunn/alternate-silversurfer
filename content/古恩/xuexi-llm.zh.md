@@ -75,6 +75,8 @@ P.S.：我不打算再评论谷歌搜索的AI模式在此事上的质量，完�
 
 _莫卡辛花。梅丽莎·坦塔奎奇昂·佐贝尔在《_Savage Kin_》开篇中，以其族群自古以来熟知的这朵花作为象征，表达对自然与非人类生命的尊重。图片来源：Sasata，CC BY-SA 3.0_
 
+> 附记：本项目采用多语言发布，但各语种版本的翻译来源并不统一。中文版本的翻译主要由大语言模型 独立完成，尚未经过人工审校。
+
 [^1]: EISELEY, Loren. **All the strange hours**: the excavation of a life. New York: Charles Scribner's Sons, 1975.
 [^2]: BRUCHAC, Margaret M. **Savage Kin**: indigenous informants and American anthropologists. Tucson: University of Arizona Press, 2018. 更多出版信息，请参阅 [PhilPapers][phil]。
 
