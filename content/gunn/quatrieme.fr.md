@@ -1,6 +1,6 @@
 ---
 title: "La technologie blockchain"
-author: "bcalvino"
+author: "agunn"
 date: 2017-12-01T23:04:12-03:00
 keywords: blockchain, science, science ouverte, confiance, examen par les pairs, financement de la recherche, conflit d'intérêts, hors de Temer
 ---

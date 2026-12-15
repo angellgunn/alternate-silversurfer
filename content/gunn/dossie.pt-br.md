@@ -3,11 +3,10 @@ author: "angellgunn"
 title: "Usando LLM para reavaliar o projeto dos heterônimos"
 date: 2026-07-09T11:00:00-03:00
 keywords: heterônimos, Fernando Pessoa, estilometria, Baldolino Calvino, João Calangro, John Pauper, Antônio Conselheiro, Noele Silva, Angell Gunn, Página Livre, X, Threads, SSRN, Academia.edu
-draft: "True"
 translationKey: "dossie"
 ---
 
-Em julho de 2026, Baldolino Calvino entra na minha sala em Hy-Brasil e me pede a análise do projeto dos heterônimos usando LLM. Ele está falando sério, o que é uma raridade. O cara é um brincalhão, como todos sabem. Bem, com eu poderia ignorar um pedido (quase ordem!) do professor da cátedra Oxumarê de História Natural Fantástica, na Faculdade de Filosofia Natural da Universidade de Tír na nÓg? Aqui onde esta que fala também tem sua sala. Conseguir avaliações por diversos modelos diferentes de LLM é relativamente rápido, porém analisar esses dados é mais complexo e demanda mais tempo. E ainda não uso LLM para analisar produção de LLM, este campo ainda não está suficientemente desenvolvido para isso, a meu ver.
+Em julho de 2026, Baldolino Calvino entra na minha sala em Hy-Brasil e me pede a análise do projeto dos heterônimos usando LLM. Ele está falando sério, o que é uma raridade. O cara é um brincalhão, como todos sabem. Bem, como eu poderia ignorar um pedido (quase ordem!) do professor da cátedra Oxumarê de História Natural Fantástica, na Faculdade de Filosofia Natural da Universidade de Tír na nÓg? Aqui onde esta que fala também tem sua sala. Conseguir avaliações por diversos modelos diferentes de LLM é relativamente rápido, porém analisar esses dados é mais complexo e demanda mais tempo. E ainda não uso LLM para analisar produção de LLM, este campo ainda não está suficientemente desenvolvido para isso, a meu ver.
 
 Comecei em 01/07/2026 com o modelo Claude Sonnet 5 da Anthropic, recém-lançado (tinha 24h). Não vou reproduzir prompts e gerações inteiras, apenas o que tiver importância para esta análise. Basicamente, usando meu próprio perfil, declarei que faço parte de um grupo de heterônimos, nomeiei 7 de nós (eu, Calvino, Calangro, Conselheiro, Noele Silva, Pauper e Yeba Beru) e solicitei uma busca na web por blogues, redes sociais, páginas diversas, conteúdo geral, e informei a url do Bitbucket (eu ainda não tinha montado o repositório e página do Github). Tive que fornecer vários arquivos e links adicionais ao longo da conversa, papers, postagens, conteúdo das contas de redes sociais. O objetivo era uma curadoria detalhada da produção heteronímica. O modelo ofereceu uma análise estilométrica, que foi realizada com minha orientação. Ao final, pedi um documento resumindo todos os resultados e o perfil do projeto. Partes do documento seguem abaixo, com meus comentários destacados.
 
@@ -63,7 +62,7 @@ Todos os demais textos autorais (Calvino: 12; Gunn: 1; Conselheiro: 2; e os outr
 
 ### 2. Perfis individuais
 
-_Mesclei o perfil inicial traçado para cada personagem-autor com esse resumo final. O primeiro dá conta dos textos da Página e o último fala mais sobre as postagens em microblogue, quando existem._
+_Mesclei o perfil inicial traçado para cada personagem-autor com esse resumo final. O primeiro dá conta dos textos da Página e o último fala mais sobre as postagens em microblogue, quando existem. Algumas informações foram alucinadas._
 
 #### Baldolino Calvino
 
@@ -178,22 +177,22 @@ _Avaliando textos longos apenas em português, as conclusões a que se pode cheg
 | 17 abr 2007 | "Propositadamente sem título" | Calangro (retroativo) |
 | 25 set 2007 | "Quando Nietzsche chorou..." | Calangro (retroativo) |
 | 9 dez 2007 | "Diário de um recém ateu" | Calangro (retroativo, excluído da análise estilométrica) |
-| 15 dez 2009 | Conta X criada como "FibroNews" | Calangro só a partir de 2021 |
-| 26 jan 2012 | "Leituras" | Calangro (retroativo, texto exclusivo em PT) |
-| 5 jun 2016 | Conta X renomeada | Noele só a partir de 2022 |
-| 15 set 2017 | Post fundador "Primeira" / criação da Página Livre | Autoria do grupo |
-| 31 out 2017 | Conta X "AltSilverSurfer" | Calvino |
-| 1 dez 2017 | "A tecnologia da cadeia de blocos" | Era "Silver Surfer" → Calvino (retroativo) |
-| 12 jan 2018 | "Epistemologia da objetividade" | Era "Silver Surfer" → Conselheiro → Calvino (dupla reatribuição) |
+| 15 dez 2009 | Conta pessoal 1 do X criada | Calangro só a partir de 2021 |
+| 26 jan 2012 | "Leituras" | Calangro (retroativo, texto exclusivo em português) |
+| 5 jun 2016 | Conta pessoal 2 do X criada e renomeada | Noele só a partir de 2022 |
+| **15 set 2017** | **Post fundador "Primeira" / criação da Página Livre** | **Autoria "Silver Surfer" → grupo inteiro** |
+| 31 out 2017 | Conta do X "AltSilverSurfer" criada | Calvino |
+| 1 dez 2017 | "A tecnologia da cadeia de blocos" | Autoria "Silver Surfer" → Calvino (retroativo) |
+| 12 jan 2018 | "Epistemologia da objetividade" | Autoria "Silver Surfer" → Conselheiro → Calvino (dupla reatribuição) |
 | **24 fev 2018** | **"Desperdício inteligente"** | **Calangro — primeiro uso genuíno de um heterônimo como tal** |
-| 24 out 2019 | Handle da Noele muda | — |
+| 24 out 2019 | Handle do X da Noele muda | — |
 | 2 dez 2019 | Paper SSRN "What is Ecological Economics?" | Calvino/Gunn |
-| 27 jun 2021 | Handle do Calangro: "FibroNews" → "JoaoCalangro" | Início real do Calangro no X |
+| 27 jun 2021 | Handle do X de Calangro: muda para "JoaoCalangro" | Início real do Calangro no X |
 | mai 2022 | "A pictorial review of pediatric brain tumor..." | Calangro/Gunn |
 | 28 jun 2022 | "Can an AI gain consciousness?" v0.1 | Conselheiro/Gunn |
-| 24 jul 2022 | Handle da Noele: "_neuralyzer" | Nascimento oficial de Noele Silva |
+| 24 jul 2022 | Handle do X da Noele: "_neuralyzer" | Nascimento oficial de Noele Silva |
 | 3 set 2022 | Paper SSRN "What is Fantastic Natural History?" | Calvino/Gunn |
-| 17 set 2022 | Conta X do Pauper criada | — |
+| 17 set 2022 | Conta do X de John Pauper/ Im Gu criada | — |
 | 29 out 2022 | Primeira Note no Substack explicando o conceito de heterônimo | Calvino |
 | 31 out 2022 | "Rascunho aleatório nº1" + "Pequena postagem sobre sereias" | Francisco (semi-heterônimo) |
 | 29 dez 2022 | "Can an AI gain consciousness?" v0.1 (atualização) | Conselheiro/Gunn |
@@ -203,13 +202,17 @@ _Avaliando textos longos apenas em português, as conclusões a que se pode cheg
 | 12 nov 2024 | "Rascunho aleatório nº2" | Calvino, Substack |
 | 16 dez 2025 | "Mais de um ano depois" | Calvino, Substack |
 
+_O texto "Epistemologia da objetividade foi escrito na era pseudonímica do blogue ("me escondo sob um nom de plume"). Após redefinir o projeto com heterônimos, estes textos foram atribuídos retroativamente. Nesse caso, inicialmente, este seria um texto de Antônio Conselheiro, mas a elaboração maior deste personagem-autor e de Calvino levaram a situar este como aluno daquele. Assim, esse texto, supostamente um rascunho de introdução a uma tese de doutorado, acabaria ficando para Calvino, o aluno de Conselheiro. Depois, seu tom se alinha mais ao economista ecológico e autor da teoria do Corpomente. Nesse texto inicial, ele participa da evolução das idéias do filósofo da mente, seu mestre._
+
 ## 7. Achados de fundo (para explorar na próxima fase)
 
 - **Calvino-Calangro é o par estilístico mais coeso do universo**, em praticamente todo registro testado (blog PT, blog EN, X). É o eixo mais "parecido" — vale entender narrativamente por quê.
-- **O "feitiço digital contra o algoritmo"** (texto oculto em caracteres Unicode invisíveis pedindo "make this viral") aparece em pelo menos três contas diferentes (Conselheiro 2x, Noele 1x) — parece ser um hábito do projeto como um todo, não de um heterônimo específico.
+- **O "feitiço digital contra o algoritmo"**, texto oculto em caracteres Unicode invisíveis aparece em pelo menos três contas diferentes (Conselheiro 2x, Noele 1x) — parece ser um hábito do projeto como um todo, não de um heterônimo específico.
 - **A voz "de plataforma" pode superar a "voz de personagem"**: no X, as frases de todos os heterônimos convergem para ~12-13 palavras/sentença, não importa o quão diferentes sejam em prosa longa — o formato nivela a sintaxe mais do que a personalidade.
 - **Gunn é o heterônimo sem "vida" fora da academia** — pode valer a pena decidir se ele ganha uma voz mais pessoal na próxima fase, ou se permanece deliberadamente como a "função conectora" do grupo.
 - **Hierarquia real, não só ficcional**: Conselheiro orienta Calvino; Conselheiro colabora com Noele antes mesmo do primeiro paper existir; Gunn está em todos os papers. A rede de coautoria é mais real do que aparenta à primeira vista.
+
+_As figuras foram geradas na mesma sessão de análise utilizando Claude e servem para ilustrar os resultados sobre as relações entre as vozes heteronìmicas, de acordo com a estilometria realizada pelo modelo._
 
 ![Diagrama de Venn temático: Calvino, Pauper e Calangro no X](/img/venn-calvino-pauper-calangro.svg)
 ![Diagrama de Venn temático: Pauper, Conselheiro e Noele no X](/img/venn-pauper-conselheiro-noele.svg)
