@@ -406,4 +406,8 @@ Este arquivo registra procedimentos assistidos por IA no repositório, com o obj
   - content/gunn/apprendre-ia.fr.md
   - content/古恩/xuexi-llm.zh.md
   - ia-log.md
-  
+
+<!-- As entradas 14 a 16 foram feitas automaticamente pelos modelos MAI Code 2 flash, começando por criar a SKILL e depois prosseguir com a tradução. Só que esse modelo (é uma família, na verdade) fez uma tentativa de usar llama3 (família de LLM locais) e argos translate (biblioteca Python para tradução) localmente. Primeiro, tentou instalar e rodar Llama 3.1 e Argos, mas obviamente falhou, pois minha máquina não suporta. Depois, tentou com modelos Llama 3.2 cada vez mais leves. Demorou mais de uma hora nesta brincadeira e falhou. Rendeu-se, por último, a realizar a tradução não local. Detalhe: nas instruções que eu dei, presentes aí nos logs, não tem absolutamente nada que sugerisse que eu queria rodar local. Foi iniciativa da MAI. Pelo menos deveria ter checado as características da máquina local antes de perder esse tempo enorma e recursos para, no fim, falhar por este caminho.
+Um detalhe adicional: depois solicitei que MAI avaliasse o que fez, listasse as tentativas e analisasse o resultado (insucesso). O modelo, porém, esqueceu tudo e mostrou apenas o processo que foi bem sucedido! Tinha chegado a escrever um script para a tradução local e depois o apagou.
+Uma dúvida interessante: LLM podem apagar as besteiras que fizeram sem deixar rastro? Aparentemente sim!
+Fiz algumas modificações na skill para deixar claro que a revisão final será humana e não deve ser alterada. Deixei a colocação de tags indicando que a revisão humana foi realizada apenas para mim, a princípio. -->
