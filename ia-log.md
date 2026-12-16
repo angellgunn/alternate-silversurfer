@@ -411,3 +411,16 @@ Este arquivo registra procedimentos assistidos por IA no repositório, com o obj
 Um detalhe adicional: depois solicitei que MAI avaliasse o que fez, listasse as tentativas e analisasse o resultado (insucesso). O modelo, porém, esqueceu tudo e mostrou apenas o processo que foi bem sucedido! Tinha chegado a escrever um script para a tradução local e depois o apagou.
 Uma dúvida interessante: LLM podem apagar as besteiras que fizeram sem deixar rastro? Aparentemente sim!
 Fiz algumas modificações na skill para deixar claro que a revisão final será humana e não deve ser alterada. Deixei a colocação de tags indicando que a revisão humana foi realizada apenas para mim, a princípio. -->
+
+## Entrada 18
+
+- Data e hora do procedimento: 2026-12-16 14:59:10 -03
+- Prompts do usuário (sem modificações):
+
+> neste arquivo, coloquei árvores temáticas dentro de code blocks. pra evitar problemas, quebrei as linhas longas. porém, quando vistas em dispositivos de tela pequena (smartphones) o texto sai da área do bloco, com um efeito bem ruim. planeje uma forma de resolver isso usando blocos ou apenas markdown, sem blocos. apresente sem modificar ainda
+
+> melhor apenas ajustar a vizualização
+
+- Arquivos modificados:
+  - themes/cocoa-eh/layouts/partials/css/main.css
+  - ia-log.md

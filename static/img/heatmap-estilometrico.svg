@@ -1,0 +1,109 @@
+<svg viewBox="0 0 780 470" xmlns="http://www.w3.org/2000/svg" font-family="Georgia, 'Times New Roman', serif">
+  <title>Heatmap estilométrico dos seis heterônimos</title>
+  <desc>Grade comparando seis métricas de estilo (palavras por frase, letras por palavra, riqueza vocabular, hashtags, exclamações e interrogações por mil palavras) entre Pauper, Calvino, Calangro, Noele, Conselheiro e Gunn. Cor mais escura indica valor mais alto dentro de cada linha.</desc>
+
+  <rect x="0" y="0" width="780" height="470" fill="#FFFFFF"/>
+
+  <!-- Cabeçalhos de coluna -->
+  <text x="235" y="60" text-anchor="middle" font-size="14" font-weight="bold" fill="#333333">Pauper</text>
+  <text x="330" y="60" text-anchor="middle" font-size="14" font-weight="bold" fill="#333333">Calvino</text>
+  <text x="425" y="60" text-anchor="middle" font-size="14" font-weight="bold" fill="#333333">Calangro</text>
+  <text x="520" y="60" text-anchor="middle" font-size="14" font-weight="bold" fill="#333333">Noele</text>
+  <text x="615" y="60" text-anchor="middle" font-size="14" font-weight="bold" fill="#333333">Conselheiro</text>
+  <text x="710" y="60" text-anchor="middle" font-size="14" font-weight="bold" fill="#333333">Gunn</text>
+
+  <!-- Linha: Palavras/frase -->
+  <text x="180" y="102" text-anchor="end" font-size="13" fill="#333333">Palavras/frase</text>
+  <rect x="190" y="75" width="90" height="50" fill="#EAF7F2"/>
+  <text x="235" y="105" text-anchor="middle" font-size="13" fill="#1A1A1A">12,3</text>
+  <rect x="285" y="75" width="90" height="50" fill="#DAEDE6"/>
+  <text x="330" y="105" text-anchor="middle" font-size="13" fill="#1A1A1A">13,3</text>
+  <rect x="380" y="75" width="90" height="50" fill="#DFF0EB"/>
+  <text x="425" y="105" text-anchor="middle" font-size="13" fill="#1A1A1A">13,0</text>
+  <rect x="475" y="75" width="90" height="50" fill="#E5F4EE"/>
+  <text x="520" y="105" text-anchor="middle" font-size="13" fill="#1A1A1A">12,6</text>
+  <rect x="570" y="75" width="90" height="50" fill="#E7F5F0"/>
+  <text x="615" y="105" text-anchor="middle" font-size="13" fill="#1A1A1A">12,4</text>
+  <rect x="665" y="75" width="90" height="50" fill="#0F6E56"/>
+  <text x="710" y="105" text-anchor="middle" font-size="13" fill="#FFFFFF">26,0 *</text>
+
+  <!-- Linha: Letras/palavra -->
+  <text x="180" y="157" text-anchor="end" font-size="13" fill="#333333">Letras/palavra</text>
+  <rect x="190" y="130" width="90" height="50" fill="#EAF7F2"/>
+  <text x="235" y="160" text-anchor="middle" font-size="13" fill="#1A1A1A">4,64</text>
+  <rect x="285" y="130" width="90" height="50" fill="#84B7A9"/>
+  <text x="330" y="160" text-anchor="middle" font-size="13" fill="#1A1A1A">5,05</text>
+  <rect x="380" y="130" width="90" height="50" fill="#B1D3C9"/>
+  <text x="425" y="160" text-anchor="middle" font-size="13" fill="#1A1A1A">4,87</text>
+  <rect x="475" y="130" width="90" height="50" fill="#BDDBD2"/>
+  <text x="520" y="160" text-anchor="middle" font-size="13" fill="#1A1A1A">4,82</text>
+  <rect x="570" y="130" width="90" height="50" fill="#A7CDC2"/>
+  <text x="615" y="160" text-anchor="middle" font-size="13" fill="#1A1A1A">4,91</text>
+  <rect x="665" y="130" width="90" height="50" fill="#0F6E56"/>
+  <text x="710" y="160" text-anchor="middle" font-size="13" fill="#FFFFFF">5,52 *</text>
+
+  <!-- Linha: TTR -->
+  <text x="180" y="212" text-anchor="end" font-size="13" fill="#333333">Riqueza vocab. (TTR)</text>
+  <rect x="190" y="185" width="90" height="50" fill="#3C8A76"/>
+  <text x="235" y="215" text-anchor="middle" font-size="13" fill="#FFFFFF">0,444</text>
+  <rect x="285" y="185" width="90" height="50" fill="#A9CEC4"/>
+  <text x="330" y="215" text-anchor="middle" font-size="13" fill="#1A1A1A">0,341</text>
+  <rect x="380" y="185" width="90" height="50" fill="#71AB9C"/>
+  <text x="425" y="215" text-anchor="middle" font-size="13" fill="#FFFFFF">0,394</text>
+  <rect x="475" y="185" width="90" height="50" fill="#277D67"/>
+  <text x="520" y="215" text-anchor="middle" font-size="13" fill="#FFFFFF">0,464</text>
+  <rect x="570" y="185" width="90" height="50" fill="#0F6E56"/>
+  <text x="615" y="215" text-anchor="middle" font-size="13" fill="#FFFFFF">0,487</text>
+  <rect x="665" y="185" width="90" height="50" fill="#EAF7F2"/>
+  <text x="710" y="215" text-anchor="middle" font-size="13" fill="#1A1A1A">0,279</text>
+
+  <!-- Linha: Hashtags -->
+  <text x="180" y="267" text-anchor="end" font-size="13" fill="#333333">Hashtags /1000 pal.</text>
+  <rect x="190" y="240" width="90" height="50" fill="#63A292"/>
+  <text x="235" y="270" text-anchor="middle" font-size="13" fill="#FFFFFF">18,8</text>
+  <rect x="285" y="240" width="90" height="50" fill="#0F6E56"/>
+  <text x="330" y="270" text-anchor="middle" font-size="13" fill="#FFFFFF">30,4</text>
+  <rect x="380" y="240" width="90" height="50" fill="#60A190"/>
+  <text x="425" y="270" text-anchor="middle" font-size="13" fill="#FFFFFF">19,1</text>
+  <rect x="475" y="240" width="90" height="50" fill="#87B9AC"/>
+  <text x="520" y="270" text-anchor="middle" font-size="13" fill="#1A1A1A">13,7</text>
+  <rect x="570" y="240" width="90" height="50" fill="#E6F5EF"/>
+  <text x="615" y="270" text-anchor="middle" font-size="13" fill="#1A1A1A">0,5</text>
+  <rect x="665" y="240" width="90" height="50" fill="#EAF7F2"/>
+  <text x="710" y="270" text-anchor="middle" font-size="13" fill="#1A1A1A">0,0</text>
+
+  <!-- Linha: Exclamações -->
+  <text x="180" y="322" text-anchor="end" font-size="13" fill="#333333">Exclamações /1000</text>
+  <rect x="190" y="295" width="90" height="50" fill="#62A291"/>
+  <text x="235" y="325" text-anchor="middle" font-size="13" fill="#FFFFFF">15,4</text>
+  <rect x="285" y="295" width="90" height="50" fill="#0F6E56"/>
+  <text x="330" y="325" text-anchor="middle" font-size="13" fill="#FFFFFF">24,8</text>
+  <rect x="380" y="295" width="90" height="50" fill="#73AC9D"/>
+  <text x="425" y="325" text-anchor="middle" font-size="13" fill="#1A1A1A">13,5</text>
+  <rect x="475" y="295" width="90" height="50" fill="#A1C9BE"/>
+  <text x="520" y="325" text-anchor="middle" font-size="13" fill="#1A1A1A">8,3</text>
+  <rect x="570" y="295" width="90" height="50" fill="#2D816B"/>
+  <text x="615" y="325" text-anchor="middle" font-size="13" fill="#FFFFFF">21,4</text>
+  <rect x="665" y="295" width="90" height="50" fill="#EAF7F2"/>
+  <text x="710" y="325" text-anchor="middle" font-size="13" fill="#1A1A1A">0,0</text>
+
+  <!-- Linha: Interrogações -->
+  <text x="180" y="377" text-anchor="end" font-size="13" fill="#333333">Interrogações /1000</text>
+  <rect x="190" y="350" width="90" height="50" fill="#368772"/>
+  <text x="235" y="380" text-anchor="middle" font-size="13" fill="#FFFFFF">14,6</text>
+  <rect x="285" y="350" width="90" height="50" fill="#68A595"/>
+  <text x="330" y="380" text-anchor="middle" font-size="13" fill="#FFFFFF">10,6</text>
+  <rect x="380" y="350" width="90" height="50" fill="#7FB4A6"/>
+  <text x="425" y="380" text-anchor="middle" font-size="13" fill="#1A1A1A">8,7</text>
+  <rect x="475" y="350" width="90" height="50" fill="#5A9D8B"/>
+  <text x="520" y="380" text-anchor="middle" font-size="13" fill="#FFFFFF">11,7</text>
+  <rect x="570" y="350" width="90" height="50" fill="#0F6E56"/>
+  <text x="615" y="380" text-anchor="middle" font-size="13" fill="#FFFFFF">17,8</text>
+  <rect x="665" y="350" width="90" height="50" fill="#EAF7F2"/>
+  <text x="710" y="380" text-anchor="middle" font-size="13" fill="#1A1A1A">0,0</text>
+
+  <!-- Legenda de escala -->
+  <text x="20" y="420" font-size="12" fill="#555555">Cor mais escura = valor mais alto dentro de cada linha (normalizado linha a linha, não entre linhas)</text>
+  <text x="20" y="440" font-size="12" fill="#555555">* Gunn: corpus é prosa acadêmica longa, não microblog — comparar essas duas linhas com cautela (efeito de gênero, não só de voz)</text>
+  <text x="20" y="460" font-size="11" fill="#999999">Fonte: arquivos de dados do X/Threads e papers SSRN, jul. 2026. Pauper, Calvino, Calangro, Noele e Conselheiro: microblog. Gunn: prosa longa.</text>
+</svg>
