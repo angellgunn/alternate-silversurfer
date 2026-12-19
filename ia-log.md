@@ -344,6 +344,8 @@ Este arquivo registra procedimentos assistidos por IA no repositório, com o obj
   - content/古恩/tansuo.zh.md
   - ia-log.md
 
+<!-- Entradas 13 a 17 são exclusivas do Github -->
+
 ## Entrada 13
 
 - Data e hora do procedimento: 2026-11-22 20:42:52 -03
@@ -412,7 +414,7 @@ Um detalhe adicional: depois solicitei que MAI avaliasse o que fez, listasse as 
 Uma dúvida interessante: LLM podem apagar as besteiras que fizeram sem deixar rastro? Aparentemente sim!
 Fiz algumas modificações na skill para deixar claro que a revisão final será humana e não deve ser alterada. Deixei a colocação de tags indicando que a revisão humana foi realizada apenas para mim, a princípio. -->
 
-## Entrada 18
+## Entrada 17
 
 - Data e hora do procedimento: 2026-12-16 14:59:10 -03
 - Prompts do usuário (sem modificações):
