@@ -9,7 +9,7 @@ Esta skill aplica a sequência OCRC de Objetivo, Contexto, Restrições e Crité
 
 ## Objetivo
 
-Checar as postagens de um personagem-autor indicado pelo usuário e identificar quais delas não possuem tradução em todos os idiomas efetivamente cobertos pelo projeto.
+Checar as postagens de um personagem-autor indicado pelo usuário e identificar quais delas não possuem tradução em todos os idiomas efetivamente cobertos pelo projeto. Se todas tiverem tradução, verificar se a tradução está atualizada e se há lacunas de conteúdo.
 
 - Comparar `translationKey`, front matter, títulos e diretórios de conteúdo.
 - Considerar também postagens sem `translationKey` ou em formatos históricos que não tenham aderido ao padrão atual.
@@ -42,7 +42,7 @@ This post was translated with LLM and not checked by humans.
   <!-- Traduit à <nom du LLM> et non révisé par l'auteur -->
 - Se a versão em mandarim tiver sido realizada principalmente por LLM, usar uma nota equivalente a:
   > 附记：本项目采用多语言发布，但各语种版本的翻译来源并不统一。中文版本的翻译主要由大语言模型 独立完成，尚未经过人工审校。
-- Se houver uma tag html comentada indicando revisão humana pelo autor em qualquer língua (exceto português), a postagem não deve ser tocada.
+- Se houver uma tag html comentada indicando revisão humana pelo autor em qualquer língua (exceto português), a postagem não deve ser tocada. Exceção: se tiver ocorrido atualização do conteúdo em português, as atualizações devem ser refletidas nas traduções, sem nehhuma modificação das traduções pre-existentes, a menos que o autor tenha autorizado explicitamente.
 - Assuma que todas as postagens em português são originais e não devem ser alteradas, nem mesmo para correção de erros de digitação ou formatação.
 - Não afirmar revisão humana em uma tradução que não tenha recebido revisão autorizada e verificável.
 - Mostrar o texto exato da nota proposta antes de inserir qualquer declaração em arquivo.
@@ -57,7 +57,7 @@ This post was translated with LLM and not checked by humans.
 - Não alterar conteúdo fora da língua, da postagem ou dos formatos autorizados.
 - Explicar antes da edição qual mensagem de esclarecimento sobre uso de LLM será adicionada, em caso de tradução assistida.
 - Nunca alterar postagens em português, nem mesmo para correção de erros de digitação ou formatação.
-- Nunca alterar postagens em que haja uma tag html comentada indicando revisão humana pelo autor.
+- Nunca alterar postagens em que haja uma tag html comentada indicando revisão humana pelo autor, exceto se houver autorização explícita para atualizar a tradução.
 
 ## Procedimento
 
@@ -75,7 +75,7 @@ This post was translated with LLM and not checked by humans.
 
 Encerrar assim que o objetivo específico da auditoria de traduções tiver sido atingido:
 
-- lacunas identificadas;
+- atualizações e lacunas identificadas;
 - idiomas cobertos definidos;
 - notificação das mensagens de transparência necessárias preparada;
 - nenhuma tradução escrita sem autorização.
