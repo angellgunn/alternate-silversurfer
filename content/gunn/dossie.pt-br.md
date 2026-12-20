@@ -3,6 +3,8 @@ author: "angellgunn"
 title: "Usando LLM para reavaliar o projeto dos heterônimos"
 date: 2026-07-09T11:00:00-03:00
 keywords: heterônimos, Fernando Pessoa, estilometria, Baldolino Calvino, João Calangro, John Pauper, Antônio Conselheiro, Noele Silva, Angell Gunn, Página Livre, X, Threads, SSRN, Academia.edu
+params:
+  math: true
 translationKey: "dossie"
 ---
 
@@ -407,7 +409,7 @@ _TTR = type-token ratio, onde _type_ são todos os tipos diferentes de palavras 
 - Calangro × Conselheiro: 12,5%
 - Noele × Conselheiro: 5,3% (mais distantes)
 
-_A métrica da similaridade ou índice de Jaccard mostra a razão entre a interseção e a união entre dois conjuntos de palavras ($J(A,B) = \frac{(A\cap B)}{(A\cup B)}$), uma avaliação simples da semelhança entre dois conjuntos de textos. Noele Silva surpreendeu nosso grupo mostrando-se mais próxima do Velho do que o restante de nós. Noele tem mesmo uma aura de iluminada. A dupla com discurso mais semelhante entre si, claro, é a Baldolino e João Calangro. São quase irmãos gêmeos._
+_A métrica da similaridade ou índice de Jaccard mostra a razão entre a interseção e a união entre dois conjuntos de palavras (\(J(A,B) = \frac{(A\cap B)}{(A\cup B)}\)), uma avaliação simples da semelhança entre dois conjuntos de textos. Noele Silva surpreendeu nosso grupo mostrando-se mais próxima do Velho do que o restante de nós. Noele tem mesmo uma aura de iluminada. A dupla com discurso mais semelhante entre si, claro, é a Baldolino e João Calangro. São quase irmãos gêmeos._
 
 ## 4. Comparação estilométrica — textos longos, inglês (Página Livre + acadêmico)
 

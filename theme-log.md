@@ -14,6 +14,8 @@ Este documento registra a origem do tema usado neste site, as diferenças entre 
 - [x] A pasta local `themes/cocoa-eh` é uma cópia adaptada, não um submodule ativo.
 - [x] O upstream tem exemplos, documentação de contribuição, layouts e ícones que não foram mantidos nesta cópia. A ausência desses arquivos parece refletir a seleção feita para este site, não uma falha comprovada de implementação.
 - [x] O projeto acrescentou ou alterou funcionalidades, em especial internacionalização, navegação, apresentação de datas, suporte a PDF, identidade/licença e adaptação para telas pequenas.
+- [x] O projeto agora permite fórmulas Markdown via Goldmark passthrough e MathJax 4.1.3, carregado somente em páginas habilitadas.
+- [x] A CI foi atualizada para Hugo 0.172.4 e o build foi validado nessa versão.
 - [x] Foram encontrados repositórios não arquivados que reproduzem a linha Cocoa EH, mas seus commits mais recentes verificáveis são de 2017 a 2020. Não há evidência suficiente para chamá-los de temas atualmente mantidos.
 - [x] O histórico de IA identifica algumas ferramentas/modelos e usos, mas não permite reconstruir de forma completa todos os modelos empregados desde 2017.
 
@@ -87,7 +89,8 @@ O checklist resume as adaptações verificadas na configuração, nos arquivos d
 | [x] | Espelho | Link com ícone no rodapé para a cópia do site no Bitbucket. | `themes/cocoa-eh/layouts/partials/footer.html`, `themes/cocoa-eh/static/img/mirror.svg`; entrada 8 em `ia-log.md` |
 | [x] | URLs e conteúdo | Ajustes em URLs geradas e em elementos de apresentação/SEO, inclusive correção de barra duplicada em URL do site. | `themes/cocoa-eh/layouts/partials/header.html`; entrada 6 em `ia-log.md` |
 | [x] | Licenciamento | Aviso separado para a licença original dos arquivos do tema e os direitos dos textos do site. | [`LICENSE`](LICENSE), [`content/license.md`](content/license.md); entrada 5 em `ia-log.md` |
-| [x] | Implantação | Migração da configuração de publicação do Bitbucket para GitHub Actions/Pages e retirada de configuração de pipeline anterior. | `.github/workflows/ci.yml`, `.gitignore`, `README.md`; entrada 0 em `ia-log.md` |
+| [x] | Notação matemática | Goldmark preserva delimitadores LaTeX `\( ... \)` e `$$ ... $$`; MathJax é carregado apenas quando `params.math` está habilitado no front matter. | `config.toml`, `layouts/partials/math.html`, `layouts/partials/footer_scripts.html`, `README.md` |
+| [x] | Implantação | Migração da configuração de publicação do Bitbucket para GitHub Actions/Pages, retirada de pipeline anterior e atualização do Hugo usado nos jobs de build/deploy para 0.172.4. | `.github/workflows/ci.yml`, `.gitignore`, `README.md`; entrada 0 em `ia-log.md` |
 
 Os caminhos de partials acima são relativos à pasta `themes/cocoa-eh/`, salvo quando o caminho completo é explicitado.
 
@@ -133,5 +136,14 @@ Os metadados atuais indicam que os três repositórios encontrados não estão m
 - [x] Avaliar as evidências de uso de modelos/ferramentas de IA sem presumir um histórico completo.
 - [x] Verificar cópias/derivados públicos e distinguir repositórios não arquivados de projetos com manutenção recente comprovável.
 - [x] Registrar as limitações da pesquisa para consultas futuras.
+
+## 7. Atualização de Hugo e suporte a matemática (20/12/2026)
+
+- A configuração da CI passou da versão 0.170.1 para 0.172.4 nos jobs de build e deploy. A versão 0.172.4 foi lançada em 18/12/2026; suas notas de versão listam correções de servidor, configuração, aliases e busca, sem mudanças incompatíveis identificadas para este site.
+- O site usa a extensão passthrough do Goldmark para preservar `\( ... \)` inline e `$$ ... $$` em bloco. A notação `$ ... $` não foi habilitada para evitar interpretar como matemática os cifrões literais usados em comandos, valores monetários e URLs.
+- O MathJax 4.1.3 é carregado pelo partial `layouts/partials/math.html`, chamado a partir do partial de scripts já sobrescrito pelo projeto. A opção `params.math` é falsa por padrão; três páginas com notação matemática a habilitam explicitamente.
+- O delimitador de bloco `\[ ... \]` foi deliberadamente omitido: `content/texts/b-o-c.en.md` usa `\[` e `\]` para escapar colchetes de citações. A página usa MathJax para suas ocorrências inline `\(c\)`, enquanto as referências entre colchetes permanecem texto.
+- A renderização do artigo `content/calvino/vc-nao-pediu.pt-br.md` também exigiu escapar as chaves do conjunto de vértices (`\{...\}`) e fechar o parêntese da segunda expressão de ciclo; sem isso, as chaves eram apenas agrupamento TeX e o parêntese permanecia aberto.
+- A configuração foi validada com `hugo --minify` em Hugo 0.172.4. No navegador, as três páginas habilitadas renderizaram matemática sem erros de TeX; as demais páginas não recebem o script do MathJax. O recurso depende de JavaScript e do CDN jsDelivr para renderizar no navegador.
 
 <!-- Decidi deixar theme-log.md na raiz, da mesma forma que ia-log.md e manter apenas o título e a data de criação no frontmatter. -->

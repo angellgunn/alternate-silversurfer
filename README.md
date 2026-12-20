@@ -97,3 +97,7 @@ O único texto dessa época que usei na Página Livre até o momento foi [_Um co
 [soul]: https://gutenberg.net.au/ebooks12/1204331h.html
 [couto]: http://hdl.handle.net/10400.14/39731
 [amor]: https://angellgunn.github.io/alternate-silversurfer/francisco/amor/
+
+## Fórmulas matemáticas nas postagens
+
+Use `\( ... \)` para matemática inline e `$$ ... $$` para fórmulas em bloco. Para carregar o MathJax apenas na página que contém fórmulas, adicione `math = true` em `[params]` no front matter. Evite `$ ... $`: o cifrão também aparece como texto literal em comandos, valores monetários e URLs.

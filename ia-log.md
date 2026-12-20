@@ -426,3 +426,24 @@ Fiz algumas modificações na skill para deixar claro que a revisão final será
 - Arquivos modificados:
   - themes/cocoa-eh/layouts/partials/css/main.css
   - ia-log.md
+
+## Entrada 18
+
+- Data e hora do procedimento: 2026-12-20 16:16:30 -03
+- Prompts do usuário (sem modificações):
+
+> Esse arquivo usa fórmulas matemáticas inline entre $$, mas o Hugo não suporta esse formato nativamente. Pesquise a melhor forma de permitir o uso de notação matemática neste projeto. Sugira as mudanças necessárias, um plano completo, porém peça autorização antes de efetivar. Verifique possíveis problemas no projeto com a implantação da solução proposta, e explique-os, se os houver. Termine ao ser autorizado a implementar a solução, ou se não o for.
+
+> sim, porém aproveite e atualize a versão de Hugo da CI (verifique se não ocorrem problemas) e por último atualize ia-log.md e theme-log.md
+
+- Arquivos modificados:
+  - .github/workflows/ci.yml
+  - README.md
+  - config.toml
+  - content/calvino/vc-nao-pediu.pt-br.md
+  - content/gunn/dossie.pt-br.md
+  - content/texts/b-o-c.en.md
+  - layouts/partials/footer_scripts.html
+  - layouts/partials/math.html
+  - theme-log.md
+  - ia-log.md
