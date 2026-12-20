@@ -447,3 +447,89 @@ Fiz algumas modificações na skill para deixar claro que a revisão final será
   - layouts/partials/math.html
   - theme-log.md
   - ia-log.md
+
+## Entrada 19
+
+- Data e hora do procedimento: 2026-12-20 18:13:37 -03
+- Prompt do usuário (sem modificações):
+
+> Avalie os arquivos na pasta Gunn em relação a traduções suportadas. Use o protocolo em SKILL.md
+
+- Arquivos modificados:
+  - ia-log.md
+
+## Entrada 20
+
+- Data e hora do procedimento: 2026-12-20 18:23:14 -03
+- Prompt do usuário (sem modificações):
+
+> As postagens segunda, terceira e quarta foram modificadas em portugues e precisarão de checagem nas outras línguas. Adianto q o conteúdo foi minimamente modificado, porém links foram adicionados e estrutura pode ter algumas diferenças. em relação a suas traduções para omandarim, convém checar se não existem na pasta do calvino em mandarim, talvez eu tenha esquecido de move-las. Se não existirem de todo, vão necessitar de criação. Dossie ainda não tem nenhuma tradução. Porém, deixe as traduções para segundo momento e me peça autorização. Proceda agora com a harmonização das postagens que foram modificadas apenas em portugues.
+
+- Arquivos modificados:
+  - ia-log.md
+
+## Entrada 21
+
+- Data e hora do procedimento: 2026-12-20 18:49:27 -03
+- Prompt do usuário (sem modificações):
+
+> As postagens segunda, terceira e quarta foram modificadas em portugues e precisarão de checagem nas outras línguas. Adianto q o conteúdo foi minimamente modificado, porém links foram adicionados e estrutura pode ter algumas diferenças. em relação a suas traduções para omandarim, convém checar se não existem na pasta do calvino em mandarim, talvez eu tenha esquecido de move-las. Se não existirem de todo, vão necessitar de criação. Dossie ainda não tem nenhuma tradução. Porém, deixe as traduções para segundo momento e me peça autorização. Proceda agora com a harmonização das postagens que foram modificadas apenas em portugues.
+
+- Autorização estruturada:
+
+> authorize=Harmonize os 3 artigos, mova as versões em mandarim para a pasta da Gunn em mandarim, mude a autoria para agunn, deixe as translationKeys alinhadas.; languages=en, fr, zh; mandarin_location=move.
+
+- Aprovação de transparência:
+
+> EN: This post includes additions translated with an LLM and not yet reviewed by the author.
+>
+> FR: Cet article comprend des ajouts traduits par un modèle de langage et pas encore révisés par l'auteur.
+
+- Arquivos modificados:
+  - content/gunn/segunda.pt-br.md
+  - content/gunn/second.en.md
+  - content/gunn/deuxieme.fr.md
+  - content/gunn/terceira.pt-br.md
+  - content/gunn/third.en.md
+  - content/gunn/troisieme.fr.md
+  - content/gunn/quarta.pt-br.md
+  - content/gunn/fourth.en.md
+  - content/gunn/quatrieme.fr.md
+  - content/卡尔维诺/dier.zh.md (movido para content/古恩/dier.zh.md)
+  - content/卡尔维诺/disan.zh.md (movido para content/古恩/disan.zh.md)
+  - content/卡尔维诺/disi.zh.md (movido para content/古恩/disi.zh.md)
+  - content/卡尔维诺/diqi.zh.md
+  - ia-log.md
+
+- Validação:
+  - `hugo --minify` passou.
+
+## Entrada 22
+
+- Data e hora do procedimento: 2026-12-20 19:02:10 -03
+- Prompt do usuário (sem modificações):
+
+> Faltaram algumas coisas. Os links foram colocados nas 3 postagens em portugues como links relativos e listados no fim do artigo, para organização. Na quarta, transformei a referência no formato markdown. Ainda na quarta, os links após a figura da cadeia de blocos / blockchain também foram trocados ou acrescentados e isso ainda não ocorreu nas traduções.
+
+- Objetivo: alinhar a estrutura de links das traduções de `segunda`, `terceira` e `quarta` com as postagens em português.
+- Alterações:
+  - Convertidos os links nas traduções EN/FR/ZH para links de referência com definições no fim do artigo.
+  - Atualizados destinos e acrescentados links que faltavam em `quarta`, inclusive os posteriores à figura da cadeia de blocos.
+  - Convertida a referência bibliográfica de `quarta` para nota de rodapé Markdown `[^1]`.
+  - Preservadas as notas de transparência e o texto em português.
+- Arquivos modificados:
+  - `content/gunn/second.en.md`
+  - `content/gunn/deuxieme.fr.md`
+  - `content/古恩/dier.zh.md`
+  - `content/gunn/third.en.md`
+  - `content/gunn/troisieme.fr.md`
+  - `content/古恩/disan.zh.md`
+  - `content/gunn/fourth.en.md`
+  - `content/gunn/quatrieme.fr.md`
+  - `content/古恩/disi.zh.md`
+  - `ia-log.md`
+- Validação:
+  - `hugo --minify` passou.
+  - `git diff --check` passou.
+  - Verificada a correspondência dos rótulos de referência entre cada postagem traduzida.
+  - `git diff --check` passou.

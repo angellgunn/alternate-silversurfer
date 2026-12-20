@@ -2,6 +2,7 @@
 title: "Morte e Vida do MacBook 2011"
 author: "agunn"
 date: 2017-11-07T23:04:12-03:00
+translationKey: "terceira"
 keywords: macbook pro, dGPU, arch linux, efi vars, force iGPU, hack of the year, foraTemer
 ---
 
