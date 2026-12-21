@@ -46,6 +46,8 @@ Vá nas configurações de _ssh_ do Github ou Bitbucket (ou Gitlab) e cole o con
 
 Configurar o seu IDE favorito também é fácil, se for o caso.
 
+Segundo: fórmulas matemáticas no Hugo. Isso é uma complicação pois esse gerador de páginas estáticas não dá suporte nativo para notação matemática. E o Baldolino me veio com essa agora de querer colocar formalismo matemático nos textos. 
+
 [git]: https://git-scm.com/
 [quarta]: /quarta.pt-br.md
 [gnu]: https://www.gnupg.org/
