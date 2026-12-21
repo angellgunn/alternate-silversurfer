@@ -1,5 +1,5 @@
 ---
-author: "angellgunn"
+author: "agunn"
 title: "Usando LLM para reavaliar o projeto dos heterônimos"
 date: 2026-07-09T11:00:00-03:00
 keywords: heterônimos, Fernando Pessoa, estilometria, Baldolino Calvino, João Calangro, John Pauper, Antônio Conselheiro, Noele Silva, Angell Gunn, Página Livre, X, Threads, SSRN, Academia.edu
