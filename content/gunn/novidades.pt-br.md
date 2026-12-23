@@ -109,10 +109,11 @@ git config remote.github.pushurl no_push
 
 ```
 
-Quando altero o repo do Github, vou lá no repo do Bitbucket, faço um _fetch_ e resolvo o restante no IDE.
+Quando altero o repo do Github, vou lá no repo do Bitbucket, faço um _fetch_ e _cherry-pick_ sem comitar (não esqueça do ```-n```!) e resolvo o restante no IDE.
 
 ```bash
 git fetch github
+git cherry-pick -n <hash-do-commit>
 ```
 
 E temos um espelhamento com revisão manual dos conflitos no seu IDE favorito.
